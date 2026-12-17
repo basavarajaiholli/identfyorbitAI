@@ -1,8 +1,8 @@
-# ML Methodology — IdentitySphere AI
+# ML Methodology — IdentityOrbit AI
 
 ## Overview
 
-IdentitySphere AI uses a hybrid detection approach combining **rule-based detectors** with **unsupervised machine learning** (Isolation Forest) to identify anomalous identity behavior across hybrid enterprise platforms.
+IdentityOrbit AI uses a hybrid detection approach combining **rule-based detectors** with **unsupervised machine learning** (Isolation Forest) to identify anomalous identity behavior across hybrid enterprise platforms.
 
 ## Behavioral Anomaly Detection (Isolation Forest)
 

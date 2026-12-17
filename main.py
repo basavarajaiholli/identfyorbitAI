@@ -1,4 +1,4 @@
-"""IdentitySphere AI - Entry point for Phase 1 pipeline execution."""
+"""IdentityOrbit AI - Entry point for Phase 1 pipeline execution."""
 
 from identitysphere.core.pipeline import main
 

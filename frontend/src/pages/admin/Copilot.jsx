@@ -341,7 +341,7 @@ ${admins.length > 8 ? `\n... and ${admins.length - 8} more admins` : ''}
   const orphanedCount = identities.filter(i => (i.status || '').toLowerCase() === 'orphaned').length;
   const topNames = [...identities].sort((a, b) => (b.risk_score || 0) - (a.risk_score || 0)).slice(0, 3);
 
-  return `**IdentitySphere Security Summary**
+  return `**IdentityOrbit Security Summary**
 
 **${totalIdentities} identities monitored | ${risks.length} active findings**
 
@@ -360,7 +360,7 @@ Ask about a specific identity by name or ID for detailed analysis, or try:
 - "Generate remediation plan for [name]"
 - "Show top risky identities"
 
-*All analysis uses structured evidence from IdentitySphere detectors.*`;
+*All analysis uses structured evidence from IdentityOrbit detectors.*`;
 }
 
 function renderBold(text) {
@@ -371,7 +371,7 @@ function renderBold(text) {
 
 export default function Copilot() {
   const [messages, setMessages] = useState([
-    { role: 'assistant', content: 'I\'m your IdentitySphere AI Security Copilot. I provide exact risk calculations, blast radius analysis, and compliance impact assessments. Ask about any identity by name or ID.' },
+    { role: 'assistant', content: 'I\'m your IdentityOrbit AI Security Copilot. I provide exact risk calculations, blast radius analysis, and compliance impact assessments. Ask about any identity by name or ID.' },
   ]);
   const [input, setInput] = useState('');
   const [typing, setTyping] = useState(false);
@@ -416,7 +416,7 @@ export default function Copilot() {
     <div className="space-y-6">
       <div>
         <h1 className="text-2xl font-bold text-white flex items-center gap-2">
-          <Sparkles size={24} className="text-red-400" /> IdentitySphere AI Security Copilot
+          <Sparkles size={24} className="text-red-400" /> IdentityOrbit AI Security Copilot
         </h1>
         <p className="text-sm text-slate-500 mt-1">Evidence-based identity risk analysis with exact calculations</p>
       </div>

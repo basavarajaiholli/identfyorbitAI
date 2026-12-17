@@ -61,7 +61,7 @@ export default function ContractorDashboard() {
   return (
     <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="space-y-5">
       <PageHeader
-        badge="Contractor Portal · IdentitySphere AI"
+        badge="Contractor Portal · IdentityOrbit AI"
         title="Contractor Access Portal"
         subtitle="Temporary limited access — assigned systems only. No privilege changes permitted."
       />

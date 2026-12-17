@@ -75,7 +75,7 @@ export function downloadReportPdf(report) {
   doc.setTextColor(255, 255, 255);
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(16);
-  doc.text('IdentitySphere AI', margin, 34);
+  doc.text('IdentityOrbit AI', margin, 34);
   doc.setFontSize(11);
   doc.text('Business Impact Report', pageWidth - margin, 34, { align: 'right' });
 
@@ -125,7 +125,7 @@ export function downloadReportPdf(report) {
   doc.setTextColor(140, 140, 140);
   y = addPageIfNeeded(doc, y, margin);
   doc.text('Visibility-only executive report. No technical controls included.', margin, y);
-  doc.text('IdentitySphere AI · Enterprise Identity Intelligence', margin, y + 12);
+  doc.text('IdentityOrbit AI · Enterprise Identity Intelligence', margin, y + 12);
 
   doc.save(`business-impact-report-${report.generatedAt.slice(0, 10)}.pdf`);
 }

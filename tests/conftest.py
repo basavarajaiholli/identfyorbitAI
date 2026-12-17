@@ -1,4 +1,4 @@
-"""Shared fixtures for IdentitySphere AI tests."""
+"""Shared fixtures for IdentityOrbit AI tests."""
 
 import pytest
 import yaml

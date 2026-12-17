@@ -43,7 +43,7 @@ from identitysphere.core.blast_radius import BlastRadius, WhatIfResult
 logger = logging.getLogger("identitysphere.copilot")
 
 SYSTEM_PROMPT = """\
-You are IdentitySphere AI Security Copilot, an expert identity security analyst.
+You are IdentityOrbit AI Security Copilot, an expert identity security analyst.
 
 ROLE:
 - You EXPLAIN identity risk findings using evidence provided to you.
@@ -481,7 +481,7 @@ class SecurityCopilot:
                 "See the **Incidents** page for clustered workflows."
             )
         return (
-            f"**IdentitySphere Copilot** (offline mode)\n\n"
+            f"**IdentityOrbit Copilot** (offline mode)\n\n"
             f"Ask about a specific person by name, e.g. "
             f"\"Why is [name] risky?\" or \"Generate remediation plan for [name]\".\n\n"
             f"Monitoring **{identity_count}** identities across hybrid platforms."

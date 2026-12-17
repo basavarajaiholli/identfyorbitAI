@@ -122,11 +122,11 @@ class LLMClient:
         body = "\n".join(data_lines) if data_lines else user_prompt[:500]
 
         return (
-            f"[IdentitySphere AI - Offline Analysis]\n\n"
+            f"[IdentityOrbit AI - Offline Analysis]\n\n"
             f"Task: {task_line}\n\n"
             f"{body}\n\n"
             f"Note: This analysis was generated in offline mode using structured evidence "
-            f"from IdentitySphere detectors, privilege calculator, behavioral engine, "
+            f"from IdentityOrbit detectors, privilege calculator, behavioral engine, "
             f"and attack graph. For richer natural-language narratives, enable online mode "
             f"with an OpenAI-compatible API endpoint."
         )

@@ -55,7 +55,7 @@ class TestLLMClient:
         client = LLMClient()
         result = client.ask("System", "Just a plain question about identity risk")
         assert isinstance(result, str)
-        assert "plain question" in result or "identity risk" in result or "IdentitySphere" in result
+        assert "plain question" in result or "identity risk" in result or "IdentityOrbit" in result
 
     def test_custom_model_config(self):
         client = LLMClient({"copilot": {"model": "claude-sonnet-4-6", "temperature": 0.1}})

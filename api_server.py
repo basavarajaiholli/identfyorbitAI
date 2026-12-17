@@ -17,7 +17,7 @@ from pydantic import BaseModel
 
 logger = logging.getLogger("identitysphere.api")
 
-app = FastAPI(title="IdentitySphere AI API", version="0.4.0")
+app = FastAPI(title="IdentityOrbit AI API", version="0.4.0")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
 
 ROOT = Path(__file__).parent
@@ -385,11 +385,11 @@ def lifecycle_events():
 @app.post("/api/pipeline/run")
 def run_pipeline():
     try:
-        from identitysphere.core.pipeline import IdentitySpherePipeline
+        from identitysphere.core.pipeline import IdentityOrbitPipeline
         import subprocess
         import sys
 
-        pipeline = IdentitySpherePipeline()
+        pipeline = IdentityOrbitPipeline()
         report = pipeline.run()
         subprocess.run([sys.executable, str(ROOT / "build_frontend_data.py")], check=True)
         _cache.clear()

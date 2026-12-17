@@ -1,4 +1,4 @@
-"""IdentitySphere Pipeline — orchestrates the full Phase 1 detection flow.
+"""IdentityOrbit Pipeline — orchestrates the full Phase 1 detection flow.
 
 Pipeline stages:
   1. GENERATE  — produce synthetic multi-platform identity dataset
@@ -43,7 +43,7 @@ from identitysphere.utils.logging_config import setup_logging
 logger = logging.getLogger("identitysphere.pipeline")
 
 
-class IdentitySpherePipeline:
+class IdentityOrbitPipeline:
     """End-to-end orchestrator for Phase 1: ingest -> resolve -> privilege -> detect."""
 
     def __init__(self, config_path: str | None = None) -> None:
@@ -83,7 +83,7 @@ class IdentitySpherePipeline:
         """Execute the full pipeline and return a structured report."""
         pipeline_start = time.time()
         logger.info("=" * 70)
-        logger.info("IdentitySphere AI - Phase 1+2+3 Pipeline")
+        logger.info("IdentityOrbit AI - Phase 1+2+3 Pipeline")
         logger.info("=" * 70)
 
         # Stage 1: Generate
@@ -285,7 +285,7 @@ class IdentitySpherePipeline:
 
         report = {
             "metadata": {
-                "product": "IdentitySphere AI",
+                "product": "IdentityOrbit AI",
                 "version": "0.3.0",
                 "phase": "1+2+3",
                 "run_timestamp": datetime.utcnow().isoformat(),
@@ -734,7 +734,7 @@ def main() -> None:
     import sys
 
     config_path = sys.argv[1] if len(sys.argv) > 1 else None
-    pipeline = IdentitySpherePipeline(config_path=config_path)
+    pipeline = IdentityOrbitPipeline(config_path=config_path)
     report = pipeline.run()
 
     sys.exit(0 if report.get("success_metrics", {}).get("identity_coverage_met") else 1)

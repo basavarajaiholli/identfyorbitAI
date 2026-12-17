@@ -1,8 +1,8 @@
-# IdentitySphere - start API + React dashboard
+# IdentityOrbit - start API + React dashboard
 $ErrorActionPreference = "Stop"
 $root = $PSScriptRoot
 
-Write-Host "IdentitySphere AI - starting services..." -ForegroundColor Cyan
+Write-Host "IdentityOrbit AI - starting services..." -ForegroundColor Cyan
 Write-Host "Project: $root" -ForegroundColor DarkGray
 
 function Test-AuthApi {

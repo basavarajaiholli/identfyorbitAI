@@ -241,14 +241,14 @@ def send_otp_email(to_email: str, otp: str, role: str) -> None:
 
     role_label = role.capitalize()
     body = (
-        f"IdentitySphere AI - Verification Code\n\n"
+        f"IdentityOrbit AI - Verification Code\n\n"
         f"Your one-time verification code is: {otp}\n\n"
         f"Role: {role_label}\n"
         f"This code expires in {OTP_TTL_SECONDS // 60} minutes.\n\n"
         f"If you did not request this code, contact security immediately."
     )
     msg = MIMEText(body, "plain", "utf-8")
-    msg["Subject"] = "IdentitySphere AI - Your Verification Code"
+    msg["Subject"] = "IdentityOrbit AI - Your Verification Code"
     msg["From"] = gmail_user
     msg["To"] = to_email
 
@@ -335,7 +335,7 @@ def inbox_notification(session_id: str) -> dict[str, Any]:
     payload = {
         "to": session["email"],
         "sent_at": session.get("sent_at"),
-        "subject": "IdentitySphere AI — Your Verification Code",
+        "subject": "IdentityOrbit AI — Your Verification Code",
         "message": message,
         "delivery_mode": mode,
     }

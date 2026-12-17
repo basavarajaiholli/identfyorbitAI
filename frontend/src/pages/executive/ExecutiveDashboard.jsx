@@ -131,7 +131,7 @@ export default function ExecutiveDashboard() {
         score={sustainabilityScore}
       />
       <PageHeader
-        badge="Executive View · IdentitySphere AI"
+        badge="Executive View · IdentityOrbit AI"
         title="Executive Risk & Impact Dashboard"
         subtitle="High-level visibility into identity risk and organizational impact. No technical controls."
       />

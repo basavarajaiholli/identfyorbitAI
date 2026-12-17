@@ -3,10 +3,10 @@
 ## 👉 https://drive.google.com/file/d/1S0dyvAy0S6a2OOf8r5mFLgyA4MrnQk-5/view
 
 <!-- <p align="center">
-  <img src="logo.png" alt="IdentitySphere AI" width="120" />
+  <img src="logo.png" alt="IdentityOrbit AI" width="120" />
 </p> -->
 
-<h1 align="center">IdentitySphere AI</h1>
+<h1 align="center">IdentityOrbit AI</h1>
 
 <p align="center">
   <strong>Graph-based cross-platform identity intelligence for hybrid enterprises</strong>
@@ -30,7 +30,7 @@
 
 ## Overview
 
-IdentitySphere AI consolidates identity signals from **Active Directory, Azure AD, AWS IAM, Okta, Salesforce, ServiceNow, and GitHub** into a unified identity graph.
+IdentityOrbit AI consolidates identity signals from **Active Directory, Azure AD, AWS IAM, Okta, Salesforce, ServiceNow, and GitHub** into a unified identity graph.
 
 It computes effective privilege through nested group traversal, detects cross-platform abuse patterns using rule-based and ML-driven detectors, performs behavioral analysis, and surfaces explainable remediation through an interactive SOC dashboard.
 
@@ -96,8 +96,8 @@ Built as the **Option A** implementation for the *Identity Sprawl & Privileged A
 
 ```bash
 # Clone the repository
-git clone https://github.com/PradeepTech-hub/IdentitySphere-AI.git
-cd IdentitySphere-AI
+git clone https://github.com/<your-username>/IdentityOrbit-AI.git
+cd IdentityOrbit-AI
 
 # Install Python dependencies
 pip install -r requirements.txt
@@ -157,7 +157,7 @@ Each role has a dedicated dashboard view tailored to its responsibilities.
 
 ## Platform Layer
 
-IdentitySphere AI models identity information across seven enterprise platforms:
+IdentityOrbit AI models identity information across seven enterprise platforms:
 
 ```text
 Active Directory
@@ -210,7 +210,7 @@ The platform layer represents identity fragments such as:
 
 ## Identity Resolution
 
-IdentitySphere AI resolves fragmented identity records using multiple attributes:
+IdentityOrbit AI resolves fragmented identity records using multiple attributes:
 
 ```text
 Email
@@ -250,7 +250,7 @@ This allows security teams to understand the complete identity instead of invest
 
 ## Effective Privilege Computation
 
-IdentitySphere AI uses **NetworkX graph traversal** to calculate effective privilege.
+IdentityOrbit AI uses **NetworkX graph traversal** to calculate effective privilege.
 
 The graph represents:
 
@@ -284,7 +284,7 @@ This helps identify privileges that are not immediately visible from direct assi
 
 ## Risk Detection
 
-IdentitySphere AI contains eight rule-based detectors:
+IdentityOrbit AI contains eight rule-based detectors:
 
 1. **Orphaned Account**
 2. **Offboarding Gap**
@@ -301,7 +301,7 @@ These detectors identify common identity and privileged-access risks across the 
 
 ## Behavioral Anomaly Detection
 
-IdentitySphere AI uses **Isolation Forest** to detect unusual identity behavior.
+IdentityOrbit AI uses **Isolation Forest** to detect unusual identity behavior.
 
 Features include:
 
@@ -346,7 +346,7 @@ The goal is to reduce false positives while preserving meaningful security findi
 
 ## Attack Path & Blast Radius
 
-IdentitySphere AI builds interactive attack graphs to show potential lateral movement.
+IdentityOrbit AI builds interactive attack graphs to show potential lateral movement.
 
 Example:
 
@@ -374,7 +374,7 @@ Attack paths are visualized through the ReactFlow-based dashboard.
 
 Individual alerts can represent the same underlying security issue.
 
-IdentitySphere AI uses **DBSCAN clustering** to group related risk events into identity-centric incidents.
+IdentityOrbit AI uses **DBSCAN clustering** to group related risk events into identity-centric incidents.
 
 ```text
 Alert 1 ─┐
@@ -524,7 +524,7 @@ http://localhost:8000
 # Project Structure
 
 ```text
-IdentitySphere-AI/
+IdentityOrbit-AI/
 ├── main.py
 ├── api_server.py
 ├── build_frontend_data.py
@@ -692,11 +692,11 @@ including:
 
 # Problem Statement Alignment
 
-IdentitySphere AI was developed for the **Identity Sprawl & Privileged Access Abuse in Hybrid Enterprises** challenge.
+IdentityOrbit AI was developed for the **Identity Sprawl & Privileged Access Abuse in Hybrid Enterprises** challenge.
 
 The solution addresses the major challenge requirements:
 
-| Challenge Requirement         | IdentitySphere AI                                |
+| Challenge Requirement         | IdentityOrbit AI                                |
 | ----------------------------- | ------------------------------------------------ |
 | Unified identity view         | Cross-platform identity resolution               |
 | Identity matching             | Weighted email/name/username matching            |
@@ -717,7 +717,7 @@ The solution addresses the major challenge requirements:
 
 # Limitations
 
-IdentitySphere AI is a **hackathon prototype** using synthetic enterprise identity data.
+IdentityOrbit AI is a **hackathon prototype** using synthetic enterprise identity data.
 
 The current implementation demonstrates the identity-intelligence and risk-analysis workflow without requiring access to live enterprise accounts.
 
@@ -748,5 +748,5 @@ Educational / hackathon challenge submission prototype.
 </p>
 
 <p align="center">
-  <sub>IdentitySphere AI — Graph-based cross-platform identity intelligence for hybrid enterprises</sub>
+  <sub>IdentityOrbit AI — Graph-based cross-platform identity intelligence for hybrid enterprises</sub>
 </p>

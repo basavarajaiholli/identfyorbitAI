@@ -1,4 +1,4 @@
-# IdentitySphere AI — Architecture (Option A)
+# IdentityOrbit AI — Architecture (Option A)
 
 Graph-based cross-platform identity intelligence for hybrid enterprises. Implements the **Option A** track: NetworkX privilege graph, scikit-learn anomaly detection, explainable composite scoring, DBSCAN incident clustering, FastAPI + React dashboard.
 

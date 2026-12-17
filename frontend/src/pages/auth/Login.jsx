@@ -211,7 +211,7 @@ export default function Login() {
             </div>
             <h1 className="text-2xl font-bold text-white" style={{
               textShadow: '0 0 20px rgba(227,25,55,0.3)',
-            }}>IdentitySphere AI</h1>
+            }}>IdentityOrbit AI</h1>
             <p className="text-sm mt-1" style={{ color: '#8B949E' }}>Identity Access Gateway</p>
           </div>
 

@@ -37,7 +37,7 @@ export function downloadRiskReportPdf(report) {
     y += lines.length * (size + 2) + 4;
   };
 
-  addLine('IdentitySphere AI — Sample Risk Report', 16, true);
+  addLine('IdentityOrbit AI — Sample Risk Report', 16, true);
   addLine(`Generated: ${report?.generated_at || new Date().toISOString()}`, 9);
   addLine(
     `Coverage: ${metrics.identity_coverage || 'N/A'} | Consolidation: ${metrics.alert_consolidation_ratio || 'N/A'}`,

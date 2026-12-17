@@ -1,4 +1,4 @@
-"""Generate optimized hackathon presentation for IdentitySphere AI — judge-friendly, visual-first."""
+"""Generate optimized hackathon presentation for IdentityOrbit AI — judge-friendly, visual-first."""
 from pptx import Presentation
 from pptx.util import Inches, Pt
 from pptx.dml.color import RGBColor
@@ -48,12 +48,12 @@ def build():
     # ═══ SLIDE 1: TITLE ═══
     s=prs.slides.add_slide(prs.slide_layouts[6]); bg(s)
     rl(s,1.5,2.0,3)
-    tx(s,1.5,2.2,10,1,"IdentitySphere AI",44,W,True)
+    tx(s,1.5,2.2,10,1,"IdentityOrbit AI",44,W,True)
     tx(s,1.5,3.3,10,0.5,"Identity Sprawl & Privileged Access Abuse Detection",22,RED,True)
     tx(s,1.5,4.1,10,0.4,"AI-Powered Cross-Platform Identity Intelligence Platform",16,G)
     tx(s,1.5,5.5,6,0.3,"Societe Generale GSC Hackathon 2026  |  Team: Pradeep M",13,G)
     tx(s,1.5,5.9,6,0.3,"Track: Identity & Access Risk Governance  |  Difficulty: Intermediate–Advanced",12,G)
-    nt(s,"Welcome. IdentitySphere AI detects identity sprawl and privileged access abuse across 7 enterprise platforms using AI-driven correlation, behavioral ML, and graph-based attack path analysis. Let me walk you through what we built.")
+    nt(s,"Welcome. IdentityOrbit AI detects identity sprawl and privileged access abuse across 7 enterprise platforms using AI-driven correlation, behavioral ML, and graph-based attack path analysis. Let me walk you through what we built.")
 
     # ═══ SLIDE 2: PROBLEM ═══
     s=prs.slides.add_slide(prs.slide_layouts[6]); bg(s)
@@ -78,7 +78,7 @@ def build():
     # ═══ SLIDE 3: SOLUTION ═══
     s=prs.slides.add_slide(prs.slide_layouts[6]); bg(s)
     tx(s,0.8,0.4,10,0.5,"Our Solution",32,W,True); rl(s,0.8,0.9,2)
-    tx(s,0.8,1.1,10,0.4,"IdentitySphere AI — 8 core capabilities",16,RED)
+    tx(s,0.8,1.1,10,0.4,"IdentityOrbit AI — 8 core capabilities",16,RED)
     caps=[
         ("🔗","Cross-Platform\nIdentity Correlation","Maps same person across 7 platforms",BLU),
         ("🔐","Effective Privilege\nCalculator","Nested group inheritance traversal",ORG),
@@ -187,7 +187,7 @@ def build():
     # ═══ SLIDE 8: ATTACK PATH DEMO ═══
     s=prs.slides.add_slide(prs.slide_layouts[6]); bg(s)
     tx(s,0.8,0.4,10,0.5,"Attack Path: Live Demo Scenario",32,W,True); rl(s,0.8,0.9,2)
-    tx(s,0.8,1.1,10,0.3,"How IdentitySphere detects, explains, and remediates a cross-platform attack",14,RED)
+    tx(s,0.8,1.1,10,0.3,"How IdentityOrbit detects, explains, and remediates a cross-platform attack",14,RED)
     steps=[
         ("🎯","STEP 1","Compromised\nIdentity","Manish Joshi\nOkta account","T1078",RED),
         ("🔀","STEP 2","Lateral\nMovement","Okta → AD → AWS\n5 platforms","T1550",ORG),
@@ -205,18 +205,18 @@ def build():
         if i<3:
             arr=s.shapes.add_shape(MSO_SHAPE.RIGHT_ARROW,Inches(x+2.85),Inches(2.9),Inches(0.3),Inches(0.35))
             arr.fill.solid(); arr.fill.fore_color.rgb=col; arr.line.fill.background()
-    tx(s,0.8,5.0,11,0.3,"IdentitySphere Response:",16,W,True)
+    tx(s,0.8,5.0,11,0.3,"IdentityOrbit Response:",16,W,True)
     bl(s,0.8,5.4,11,1.5,[
         "Detected by rule engine + behavioral ML (anomaly score 72/100)",
         "AI Copilot: evidence-based narrative with MITRE ATT&CK mapping",
         "Remediation: Revoke AWS Admin, disable AD Domain Admin, enforce Okta MFA",
         "Blast radius reduced from 14 to 4 resources (71% reduction)",
     ],12)
-    nt(s,"This is our demo scenario. An attacker compromises an Okta account, moves laterally to AD and AWS, escalates to Domain Admin, and reaches the domain controller. IdentitySphere detects this in real-time, the AI Copilot explains the risk with MITRE mapping, and generates platform-specific remediation. Blast radius drops 71% after remediation.")
+    nt(s,"This is our demo scenario. An attacker compromises an Okta account, moves laterally to AD and AWS, escalates to Domain Admin, and reaches the domain controller. IdentityOrbit detects this in real-time, the AI Copilot explains the risk with MITRE mapping, and generates platform-specific remediation. Blast radius drops 71% after remediation.")
 
     # ═══ SLIDE 9: WHY WE STAND OUT ═══
     s=prs.slides.add_slide(prs.slide_layouts[6]); bg(s)
-    tx(s,0.8,0.4,10,0.5,"Why IdentitySphere AI Stands Out",32,W,True); rl(s,0.8,0.9,2)
+    tx(s,0.8,0.4,10,0.5,"Why IdentityOrbit AI Stands Out",32,W,True); rl(s,0.8,0.9,2)
     diffs=[
         ("Cross-Platform Correlation","Maps same person across 7 platforms — no other tool does this end-to-end",RED),
         ("Effective Privilege Calculation","Traverses nested group inheritance — reveals hidden admin access",ORG),
@@ -275,17 +275,17 @@ def build():
     # ═══ SLIDE 12: CONCLUSION ═══
     s=prs.slides.add_slide(prs.slide_layouts[6]); bg(s)
     rl(s,3.5,1.5,6)
-    tx(s,1.5,1.7,10,0.8,"IdentitySphere AI",40,W,True,PP_ALIGN.CENTER)
+    tx(s,1.5,1.7,10,0.8,"IdentityOrbit AI",40,W,True,PP_ALIGN.CENTER)
     metrics2=[("370","Identities",RED),("7","Platforms",BLU),("505","Risks Detected",ORG),("90.1%","Alert Reduction",GRN)]
     for i,(v,l,col) in enumerate(metrics2):
         card(s,1.5+i*2.7,2.8,2.4,1.1,l,v,col)
     tx(s,1.5,4.5,10,0.8,'"Transforming fragmented identity data into\nactionable security intelligence through AI-driven\nrisk detection, privilege analysis, and\nexplainable remediation."',20,W,True,PP_ALIGN.CENTER)
     rl(s,4.5,5.7,4)
     tx(s,2,6.0,9,0.5,"Thank you  |  Questions?",28,RED,True,PP_ALIGN.CENTER)
-    tx(s,2,6.6,9,0.3,"github.com/pradi1626-16/IdentitySphere  |  Pradeep M",13,G,False,PP_ALIGN.CENTER)
-    nt(s,"To conclude: IdentitySphere AI addresses every requirement in the problem statement. 370 identities analyzed across 7 platforms, 505 risks detected with 90.1% alert reduction. All success criteria met, all deliverables complete, all compliance frameworks mapped. It transforms fragmented identity data into actionable security intelligence. Thank you — happy to take questions.")
+    tx(s,2,6.6,9,0.3,"github.com/pradi1626-16/IdentityOrbit  |  Pradeep M",13,G,False,PP_ALIGN.CENTER)
+    nt(s,"To conclude: IdentityOrbit AI addresses every requirement in the problem statement. 370 identities analyzed across 7 platforms, 505 risks detected with 90.1% alert reduction. All success criteria met, all deliverables complete, all compliance frameworks mapped. It transforms fragmented identity data into actionable security intelligence. Thank you — happy to take questions.")
 
-    out="IdentitySphere_AI_Hackathon_Presentation.pptx"
+    out="IdentityOrbit_AI_Hackathon_Presentation.pptx"
     prs.save(out)
     print(f"Saved: {out}")
 

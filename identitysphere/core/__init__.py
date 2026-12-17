@@ -12,7 +12,7 @@ __all__ = [
     "LLMClient",
     "SecurityCopilot",
     "DatasetExporter",
-    "IdentitySpherePipeline",
+    "IdentityOrbitPipeline",
 ]
 
 _LAZY_IMPORTS = {
@@ -27,7 +27,7 @@ _LAZY_IMPORTS = {
     "LLMClient": ("identitysphere.core.llm", "LLMClient"),
     "SecurityCopilot": ("identitysphere.core.copilot", "SecurityCopilot"),
     "DatasetExporter": ("identitysphere.core.export", "DatasetExporter"),
-    "IdentitySpherePipeline": ("identitysphere.core.pipeline", "IdentitySpherePipeline"),
+    "IdentityOrbitPipeline": ("identitysphere.core.pipeline", "IdentityOrbitPipeline"),
 }
 
 

@@ -1,4 +1,4 @@
-# IdentitySphere AI — Data Dictionary
+# IdentityOrbit AI — Data Dictionary
 
 Synthetic hybrid-identity dataset exported to `identitysphere/data/generated/`. All files are produced by `identitysphere/core/export.py` after pipeline generation.
 

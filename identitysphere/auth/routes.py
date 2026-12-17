@@ -221,7 +221,7 @@ def webauthn_register_begin(body: WebAuthnBeginBody):
 
     options = w["generate_registration_options"](
         rp_id=auth.rp_id(),
-        rp_name="IdentitySphere AI",
+        rp_name="IdentityOrbit AI",
         user_id=user_id,
         user_name=email,
         user_display_name=email.split("@")[0],

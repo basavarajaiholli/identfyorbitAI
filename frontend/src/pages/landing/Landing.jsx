@@ -341,7 +341,7 @@ export default function Landing() {
               <span className="ml-2 text-white font-bold text-sm tracking-wide">IS</span>
             </div>
             <span className="font-bold text-white text-sm tracking-wide hidden sm:inline" style={{ fontFamily: "'Orbitron', sans-serif" }}>
-              IdentitySphere AI
+              IdentityOrbit AI
             </span>
           </div>
 
@@ -522,7 +522,7 @@ export default function Landing() {
         {/* ─── FOOTER ─── */}
         <footer className="text-center py-5 text-xs text-white/25 tracking-wide"
           style={{ borderTop: '1px solid rgba(227,25,55,0.1)' }}>
-          IdentitySphere AI - AI-Powered Identity Intelligence Platform
+          IdentityOrbit AI - AI-Powered Identity Intelligence Platform
         </footer>
       </div>
     </div>

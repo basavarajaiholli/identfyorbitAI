@@ -7,14 +7,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from identitysphere.core.pipeline import IdentitySpherePipeline
+from identitysphere.core.pipeline import IdentityOrbitPipeline
 
 
 def main():
     cfg_path = ROOT / "identitysphere" / "config" / "settings.yaml"
 
     print("Running pipeline to regenerate artifacts...")
-    pipeline = IdentitySpherePipeline(config_path=str(cfg_path))
+    pipeline = IdentityOrbitPipeline(config_path=str(cfg_path))
     report = pipeline.run()
 
     import subprocess

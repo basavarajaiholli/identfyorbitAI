@@ -1,4 +1,4 @@
-"""One-time Gmail SMTP setup for IdentitySphere OTP delivery.
+"""One-time Gmail SMTP setup for IdentityOrbit OTP delivery.
 
 OTP is sent TO whatever email each user enters on the login form.
 GMAIL_USER is the single Gmail account the app uses to send those emails.

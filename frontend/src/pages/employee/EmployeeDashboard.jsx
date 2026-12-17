@@ -89,7 +89,7 @@ export default function EmployeeDashboard() {
   return (
     <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="space-y-5">
       <PageHeader
-        badge="Employee Portal · IdentitySphere AI"
+        badge="Employee Portal · IdentityOrbit AI"
         title="My Access Requests"
         subtitle="Request temporary access to platforms and roles — reviewed by security admin"
       />

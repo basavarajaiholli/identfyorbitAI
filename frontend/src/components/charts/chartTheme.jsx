@@ -1,4 +1,4 @@
-/** Shared Recharts styling — matches IdentitySphere landing page */
+/** Shared Recharts styling — matches IdentityOrbit landing page */
 
 export const CHART_TOOLTIP_STYLE = {
   background: 'rgba(8, 10, 18, 0.96)',

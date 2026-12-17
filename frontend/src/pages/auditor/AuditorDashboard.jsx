@@ -148,7 +148,7 @@ export default function AuditorDashboard() {
   return (
     <div className="space-y-5">
       <PageHeader
-        badge="Auditor Portal · IdentitySphere AI"
+        badge="Auditor Portal · IdentityOrbit AI"
         title="Governance & Compliance Center"
         subtitle="Read-only compliance view — NIST, GDPR, CIS Controls"
       />

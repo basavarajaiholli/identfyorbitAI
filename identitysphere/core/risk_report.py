@@ -89,7 +89,7 @@ def build_risk_report_html(report: dict[str, Any]) -> str:
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>IdentitySphere AI — Identity Risk Report</title>
+  <title>IdentityOrbit AI — Identity Risk Report</title>
   <style>
     :root {{ --red: #c1122f; --bg: #0f1117; --card: #1a1d27; --text: #e2e8f0; --muted: #94a3b8; }}
     * {{ box-sizing: border-box; }}
@@ -130,7 +130,7 @@ def build_risk_report_html(report: dict[str, Any]) -> str:
 </head>
 <body>
   <div class="wrap">
-    <h1>IdentitySphere AI — Sample Risk Report</h1>
+    <h1>IdentityOrbit AI — Sample Risk Report</h1>
     <p class="subtitle">Cross-platform identity &amp; privilege risk assessment · Generated {_esc(generated)}</p>
 
     <div class="summary">
@@ -143,7 +143,7 @@ def build_risk_report_html(report: dict[str, Any]) -> str:
     {body}
 
     <div class="footer">
-      IdentitySphere AI · Option A Graph-Based Cross-Platform Identity Intelligence ·
+      IdentityOrbit AI · Option A Graph-Based Cross-Platform Identity Intelligence ·
       Frameworks: NIST AC-2/AC-6, MITRE T1078/T1098/T1550, GDPR Art. 5/32, CIS 5/6
     </div>
   </div>

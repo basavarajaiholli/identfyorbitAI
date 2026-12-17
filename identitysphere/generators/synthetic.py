@@ -1,4 +1,4 @@
-"""Synthetic data generator for IdentitySphere AI.
+"""Synthetic data generator for IdentityOrbit AI.
 
 Generation method: rule-based seeding with controlled anomaly injection.
 Each identity is assigned an anomaly category at creation time based on the

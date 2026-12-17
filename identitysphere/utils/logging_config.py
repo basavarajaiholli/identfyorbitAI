@@ -1,4 +1,4 @@
-"""Logging configuration for IdentitySphere AI."""
+"""Logging configuration for IdentityOrbit AI."""
 
 import logging
 import sys
